@@ -43,11 +43,10 @@ It demonstrates the use of **HTML, CSS, and JavaScript (DOM Manipulation)** to c
 
 ##  Project Structure
 
-📁 Task 2
-┣ 📄 index.html → Main HTML file
-┣ 📄 style.css → Styles (floating labels, layout, colors)
-┗ 📄 script.js → Form validation + To-Do list logic
-
+task 2/
+├── index.html
+├── style.css
+└── script.js
 
 ---
 ## ScreenShot
