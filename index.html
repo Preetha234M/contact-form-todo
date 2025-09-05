@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Project - Contact & To-Do</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <h1>Web Technology Task – Contact Form & To-Do App</h1>
+  </nav>
+
+  <!-- Main Container -->
+  <div class="container">
+    <!-- Contact Form -->
+    <div class="form-section">
+      <h2>Contact Form</h2>
+      <form id="contactForm">
+        <div class="input-group">
+          <input type="text" id="name" required>
+          <label for="name">Enter your name</label>
+        </div>
+
+        <div class="input-group">
+          <input type="email" id="email" required>
+          <label for="email">Enter your email</label>
+        </div>
+
+        <div class="input-group">
+          <input type="text" id="subject" required>
+          <label for="subject">Subject</label>
+        </div>
+
+        <button type="submit">Submit</button>
+      </form>
+      <p id="formMessage"></p>
+    </div>
+
+    <!-- To-Do List -->
+    <div class="todo-section">
+      <h2>To-Do List</h2>
+      <div class="todo-input">
+        <input type="text" id="taskInput" placeholder="Add a new task...">
+        <button id="addTask">Add Task</button>
+      </div>
+      <ul id="taskList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
